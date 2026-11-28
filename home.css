@@ -1,4 +1,4 @@
-/* 2026-11-28 redesign of the Chinese homepage (index.html), requested by the site owner. Built with the Hallmark design rules; see _notes/CHANGELOG.md. */
+/* 2026-11-28 redesign of the site pages (index/en/th), requested by the site owner. Built with the Hallmark design rules; see _notes/CHANGELOG.md. */
 /* Hallmark · shape: Long Document, regrouped · genre: modern-minimal · theme: Rim (deal 2/3, seed taiwan-agent-italian-synthetic-03d8·743f612f·2026-11-28·r0), brand palette by request · redesign: full
  * hero: Poster · nav: edge-aligned · footer: mast · imagery: photographs · signature: the Porto Marghera aerial under a tricolore-ruled head
  * axes: dark/grotesk-sans/warm · posture: committed · contrast: pass · fold: pass · v2.0.0 */
@@ -159,3 +159,7 @@ footer.site { background: var(--color-paper-3); border-top: var(--rule-hair) sol
 .credits a { color: inherit; text-decoration: underline; text-decoration-color: oklch(36% 0.02 255); }
 .credits a:hover { color: var(--color-muted); }
 .credits a:active { color: var(--color-ink-2); }
+
+/* contact number: scaled so the longer Thai/English number never overflows its column */
+.contact-list .big { font-size: clamp(2rem, 3.8vw, 3.75rem); }
+:lang(th) body, :lang(th) h1, :lang(th) h2, :lang(th) h3 { font-family: "Noto Sans Thai", "Leelawadee UI", "Noto Sans TC", ui-sans-serif, system-ui, sans-serif; }
