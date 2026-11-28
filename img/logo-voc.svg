@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 48" role="img" aria-label="馬雲有限公司 VOC Ltd.">
+  <title>馬雲有限公司 VOC Ltd.</title>
+  <g fill="#14202e">
+    <polygon points="0,4 9.5,4 17.5,29 25.5,4 35,4 22,38 13,38"/>
+    <path fill="none" stroke="#14202e" stroke-width="6.5" d="M55,8.25 a12.75,12.75 0 1 0 0.01,0 z"/>
+    <path fill="none" stroke="#14202e" stroke-width="6.5" d="M102.2,11.8 A12.75,12.75 0 1 0 102.2,30.2"/>
+  </g>
+  <rect x="0" y="43" width="34" height="4" fill="#009246"/>
+  <rect x="36" y="43" width="34" height="4" fill="#ffffff" stroke="#14202e" stroke-opacity="0.3" stroke-width="0.75"/>
+  <rect x="72" y="43" width="34" height="4" fill="#ce2b37"/>
+  <line x1="126" y1="4" x2="126" y2="47" stroke="#14202e" stroke-opacity="0.25" stroke-width="1"/>
+  <text x="140" y="22" font-family="'Noto Sans TC','Microsoft JhengHei',sans-serif" font-size="17" font-weight="500" fill="#14202e">馬雲有限公司</text>
+  <text x="140" y="43" font-family="'Helvetica Neue',Arial,sans-serif" font-size="15" letter-spacing="0.5" fill="#14202e" fill-opacity="0.75">VOC Ltd.</text>
+</svg>
