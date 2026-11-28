@@ -165,3 +165,15 @@ footer.site { background: var(--color-paper-3); border-top: var(--rule-hair) sol
 /* contact number: scaled so the longer Thai/English number never overflows its column */
 .contact-list .big { font-size: clamp(2rem, 3.8vw, 3.75rem); }
 :lang(th) body, :lang(th) h1, :lang(th) h2, :lang(th) h3 { font-family: "Noto Sans Thai", "Leelawadee UI", "Noto Sans TC", ui-sans-serif, system-ui, sans-serif; }
+
+/* ---------- legal pages (privacy*.html, terms*.html) — 2026-11-28: moved to the new design; clause wording unchanged ---------- */
+.legal-page { padding-block: var(--space-3xl) var(--section-gap-s); }
+.legal-page .legal-in { max-width: calc(46rem + 2 * var(--gutter)); }
+.legal-page h2 { max-width: none; font-size: var(--text-section); line-height: 1.15; margin-bottom: var(--space-md); }
+.legal-page h2 .it { display: block; width: 96px; height: 3px; margin-bottom: var(--space-lg); background: linear-gradient(90deg, var(--color-it-green) 0 33.3%, var(--color-it-white) 33.3% 66.6%, var(--color-it-red) 66.6% 100%); }
+.legal-page h2 + p { color: var(--color-muted); font-size: var(--text-sm); margin-bottom: var(--space-2xl); }
+.legal-page h3 { max-width: none; font-size: var(--text-lg); line-height: 1.35; margin-top: var(--space-xl); padding-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); }
+.legal-page p { max-width: none; margin-top: var(--space-sm); color: var(--color-ink); line-height: 1.75; overflow-wrap: break-word; }
+.legal-page a { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-muted); text-underline-offset: 0.2em; overflow-wrap: anywhere; transition: color var(--dur-short) var(--ease-out); }
+.legal-page a:hover { color: var(--color-accent-2); }
+@media (max-width: 40rem) { .legal-page { padding-block: var(--space-2xl) var(--section-gap-s); } }

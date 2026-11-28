@@ -17,7 +17,7 @@
 - 檢查：`sloplint --render`（Hallmark 內建）在 8 種螢幕寬度檢查，0 FAIL；`--kept` 確認舊版全部 7 個連結、9 個標題都保留。
 - 新 logo：自繪 SVG 字標「VOC」＋綠白紅細條（img/logo-voc.svg、img/favicon.svg）。刻意不使用 ENI 六腳狗或 Versalis 標誌。舊 logo.png 保留未刪。
 - 新樣式套用在 index.html、en.html、th.html（中／英／泰）：home.css（頁面）＋tokens.css、base.css（設計變數與基礎）。
-  隱私／條款頁（法律文件）仍使用舊的 style.css，刻意不改。泰文頁加用 Noto Sans Thai 字型。
+  隱私／條款頁（法律文件）原本沿用舊的 style.css；2026-11-28 已改用新設計（home.css 的 .legal-page 區塊），條文文字未改（見文末）。style.css 已無頁面使用，保留未刪。泰文頁加用 Noto Sans Thai 字型。
 - 照片（Wikimedia Commons，已下載到 img/）：Porto Marghera 空拍（Marc Ryckaert, CC BY-SA 4.0）、
   威尼斯大運河（Wolfgang Moroder, CC BY-SA 3.0）、高雄港貨櫃碼頭（tommy.lan, CC BY-SA 2.0）。
   授權要求標示作者；依 Willie 要求以接近底色的小字放在頁尾，未放地點說明文字。完整出處見 img/CREDITS.txt。
@@ -52,3 +52,5 @@
   聯絡信箱改為 claire@prontto.com.tw（應站長要求：陌生來信由 Claire 處理）。法律頁僅改信箱一行。
 - 2026-11-28 contact details / 聯絡資料更正：Willie reported that phone and fax are the same number (02) 2883-6089, the tax ID 50764847 must appear, and the address is now 4F., No. 250, Sec. 4, Chongqing N. Rd., Shilin Dist., Taipei City 111, Taiwan. Added an address row to the contact section and a tax ID line to the footer on index/en/th (Thai page uses the English address); new styles `.contact-list .addr` and `.taxid` in home.css. Phone unchanged, no fax added. Legal pages (privacy*/terms*) unchanged.
   Willie 於 2026-11-28 告知：電話與傳真同一支 (02) 2883-6089；統一編號 50764847 必須標示；地址改為臺北市士林區重慶北路四段250號4樓（111）。三語首頁聯絡區新增「地址」列、頁尾新增統一編號一行；電話不變、不加傳真；隱私／條款頁未更動。
+- 2026-11-28 legal pages / 法律頁改版：the owner pointed out that the privacy and terms pages (privacy*.html, terms*.html, zh/en/th) had not been updated with the rest of the site. They now use the new design (same head, header, language switcher and footer as the home pages; new `.legal-page` block at the end of home.css) and the contact clause 8 shows the new address and tax ID. The wording of all clauses, titles and the effective-date line is unchanged (verified by a text diff of h1/h2/h3/p against main: the only additions are the address and tax ID lines).
+  Willie 指出隱私政策與服務條款頁沒有跟著改版。六頁現已套用新設計（頁首、語言切換、頁尾與首頁一致），第 8 條聯絡資訊新增地址與統一編號兩行；其餘條文、標題與生效日期逐字未變（已用文字比對驗證）。

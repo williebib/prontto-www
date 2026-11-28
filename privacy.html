@@ -1,28 +1,46 @@
 <!DOCTYPE html>
+<!-- 2026-11-28: legal page moved to the new site design; clause wording unchanged (see _notes/CHANGELOG.md). -->
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>隱私政策｜馬雲有限公司 VOC Ltd.</title>
 <meta name="robots" content="index,follow">
-<link rel="icon" href="logo.png">
-<link rel="stylesheet" href="style.css">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="home.css">
 </head>
 <body>
-<div class="tricolore"></div>
-<header class="site"><div class="wrap head-in">
-  <div class="brand">
-    <a href="index.html"><img src="logo.png" alt="VOC Ltd. logo"></a>
-    <span class="name"><b>馬雲有限公司</b>VOC Ltd.　隱私政策</span>
-  </div>
-  <nav class="langs" aria-label="語言">
-    <a href="privacy.html" aria-current="page">中文</a>
-    <a href="privacy-en.html">English</a>
-    <a href="privacy-th.html">ไทย</a>
-  </nav>
-</div></header>
+<div class="tricolore" aria-hidden="true"><span></span><span></span><span></span></div>
 
-<main class="legal"><div class="wrap">
+<header class="site">
+  <div class="container head-in">
+    <a class="brand" href="index.html" aria-label="馬雲有限公司 VOC Ltd. 首頁">
+      <svg class="mark" viewBox="0 0 106 48" aria-hidden="true" focusable="false">
+        <polygon fill="currentColor" points="0,4 9.5,4 17.5,29 25.5,4 35,4 22,38 13,38"/>
+        <path fill="none" stroke="currentColor" stroke-width="6.5" d="M55,8.25 a12.75,12.75 0 1 0 0.01,0 z"/>
+        <path fill="none" stroke="currentColor" stroke-width="6.5" d="M102.2,11.8 A12.75,12.75 0 1 0 102.2,30.2"/>
+        <rect class="m-g" x="0" y="43" width="34" height="4"/>
+        <rect class="m-w" x="36" y="43" width="34" height="4"/>
+        <rect class="m-r" x="72" y="43" width="34" height="4"/>
+      </svg>
+      <span class="name"><b>馬雲有限公司</b><span>VOC Ltd.</span></span>
+    </a>
+    <div class="head-end">
+      <nav class="langs" aria-label="語言">
+        <a href="privacy.html" aria-current="page">中文</a>
+        <a href="privacy-en.html" lang="en">English</a>
+        <a href="privacy-th.html" lang="th">ไทย</a>
+      </nav>
+      <a class="btn btn--line head-cta" href="index.html#contact">聯絡詢價</a>
+    </div>
+  </div>
+</header>
+
+<main class="legal-page"><div class="container legal-in">
   <h2><span class="it"></span>隱私政策</h2>
   <p>馬雲有限公司（VOC Ltd.）　生效日期：2026 年 10 月 22 日</p>
 
@@ -50,11 +68,33 @@
   <h3>八、聯絡窗口</h3>
   <p>馬雲有限公司（VOC Ltd.）<br>
   電話：<a href="tel:+886228836089">02-2883-6089</a>　
-  電子郵件：<a href="mailto:claire@prontto.com.tw">claire@prontto.com.tw</a></p>
+  電子郵件：<a href="mailto:claire@prontto.com.tw">claire@prontto.com.tw</a><br>
+  地址：臺北市士林區重慶北路四段250號4樓<br>
+  統一編號：50764847</p>
 </div></main>
 
-<footer class="site"><div class="wrap">
-  <nav><a href="index.html">回首頁</a><a href="terms.html">服務條款</a></nav>
-</div></footer>
+<footer class="site">
+  <div class="container foot-in">
+    <div class="foot-brand">
+      <svg class="mark" viewBox="0 0 106 48" aria-hidden="true" focusable="false">
+        <polygon fill="currentColor" points="0,4 9.5,4 17.5,29 25.5,4 35,4 22,38 13,38"/>
+        <path fill="none" stroke="currentColor" stroke-width="6.5" d="M55,8.25 a12.75,12.75 0 1 0 0.01,0 z"/>
+        <path fill="none" stroke="currentColor" stroke-width="6.5" d="M102.2,11.8 A12.75,12.75 0 1 0 102.2,30.2"/>
+        <rect class="m-g" x="0" y="43" width="34" height="4"/>
+        <rect class="m-w" x="36" y="43" width="34" height="4"/>
+        <rect class="m-r" x="72" y="43" width="34" height="4"/>
+      </svg>
+      <p class="foot-name">馬雲有限公司 VOC Ltd.</p>
+    </div>
+    <nav class="foot-nav" aria-label="頁尾">
+      <a href="index.html">回首頁</a>
+      <a href="terms.html">服務條款</a>
+      <a href="privacy-en.html" lang="en">English</a>
+      <a href="privacy-th.html" lang="th">ไทย</a>
+    </nav>
+    <p class="legal">© 馬雲有限公司 VOC Ltd.　本網站內容僅供一般資訊參考，不構成報價或合約。</p>
+    <p class="taxid">統一編號 50764847</p>
+  </div>
+</footer>
 </body>
 </html>
