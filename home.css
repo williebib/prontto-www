@@ -166,14 +166,54 @@ footer.site { background: var(--color-paper-3); border-top: var(--rule-hair) sol
 .contact-list .big { font-size: clamp(2rem, 3.8vw, 3.75rem); }
 :lang(th) body, :lang(th) h1, :lang(th) h2, :lang(th) h3 { font-family: "Noto Sans Thai", "Leelawadee UI", "Noto Sans TC", ui-sans-serif, system-ui, sans-serif; }
 
-/* ---------- legal pages (privacy*.html, terms*.html) — 2026-11-28: moved to the new design; clause wording unchanged ---------- */
-.legal-page { padding-block: var(--space-3xl) var(--section-gap-s); }
-.legal-page .legal-in { max-width: calc(46rem + 2 * var(--gutter)); }
-.legal-page h2 { max-width: none; font-size: var(--text-section); line-height: 1.15; margin-bottom: var(--space-md); }
-.legal-page h2 .it { display: block; width: 96px; height: 3px; margin-bottom: var(--space-lg); background: linear-gradient(90deg, var(--color-it-green) 0 33.3%, var(--color-it-white) 33.3% 66.6%, var(--color-it-red) 66.6% 100%); }
-.legal-page h2 + p { color: var(--color-muted); font-size: var(--text-sm); margin-bottom: var(--space-2xl); }
-.legal-page h3 { max-width: none; font-size: var(--text-lg); line-height: 1.35; margin-top: var(--space-xl); padding-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); }
-.legal-page p { max-width: none; margin-top: var(--space-sm); color: var(--color-ink); line-height: 1.75; overflow-wrap: break-word; }
-.legal-page a { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-muted); text-underline-offset: 0.2em; overflow-wrap: anywhere; transition: color var(--dur-short) var(--ease-out); }
-.legal-page a:hover { color: var(--color-accent-2); }
-@media (max-width: 40rem) { .legal-page { padding-block: var(--space-2xl) var(--section-gap-s); } }
+/* ---------- legal pages (privacy*.html, terms*.html) ----------
+ * 2026-11-28: typographic layout. Clause wording is unchanged; only wrappers, ids and the table of contents were added.
+ * Desktop (>= 1100px): sticky contents list on the left, one reading column on the right.
+ * Below 1100px: contents become a compact list above the clauses. */
+.legal-page { --legal-toc: 14rem; --legal-gap: clamp(3rem, 5vw, 5.5rem); --legal-measure: 38rem; padding-block: clamp(3rem, 6vw, 5.5rem) var(--section-gap-s); }
+:lang(zh-Hant) .legal-page { --legal-measure: 42.5rem; }
+:lang(th) .legal-page { --legal-measure: 40rem; }
+.legal-page .legal-in { max-width: calc(var(--legal-toc) + var(--legal-gap) + var(--legal-measure) + 2 * var(--gutter)); display: grid; grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 1099.98px) { .legal-page .legal-in { max-width: calc(var(--legal-measure) + 2 * var(--gutter)); } }
+
+/* page head: eyebrow, title, quiet meta, hairline */
+.legal-head { padding-bottom: var(--space-xl); border-bottom: var(--rule-hair) solid var(--color-rule); margin-bottom: var(--space-xl); }
+.legal-eyebrow { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.75rem; font-size: var(--text-sm); letter-spacing: 0.04em; color: var(--color-muted); margin-bottom: var(--space-lg); }
+.legal-eyebrow .sep { width: 1.25rem; height: 1px; background: var(--color-muted-2); }
+.legal-head h1 { max-width: 22ch; font-size: clamp(2.25rem, 3vw + 1rem, 3.5rem); line-height: 1.1; letter-spacing: var(--tracking-display); }
+:lang(th) .legal-head h1 { line-height: 1.3; }
+.legal-head h1 .it { display: block; width: 72px; height: 3px; margin-bottom: var(--space-lg); background: linear-gradient(90deg, var(--color-it-green) 0 33.33%, var(--color-it-white) 33.33% 66.66%, var(--color-it-red) 66.66% 100%); }
+.legal-meta { margin-top: var(--space-md); font-size: var(--text-sm); color: var(--color-muted); max-width: none; }
+
+/* table of contents */
+.legal-toc { margin-bottom: var(--space-xl); padding-bottom: var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.legal-toc-label { font-size: var(--text-xs); letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-muted); margin-bottom: var(--space-sm); }
+.legal-toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.125rem 1.5rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+.legal-toc a { display: block; padding: 0.375rem 0; font-size: var(--text-sm); line-height: 1.45; color: var(--color-ink-2); text-decoration: none; transition: color var(--dur-short) var(--ease-out); }
+.legal-toc a:hover { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-it-green); text-underline-offset: 0.25em; }
+
+/* clauses */
+.legal-clauses { max-width: var(--legal-measure); min-width: 0; }
+.legal-clauses h3 { max-width: none; scroll-margin-top: 6.5rem; margin-top: 2.5rem; padding-top: 2rem; border-top: var(--rule-hair) solid var(--color-rule); font-size: 1.25rem; line-height: 1.4; font-weight: var(--display-weight); letter-spacing: -0.005em; color: var(--color-ink); text-wrap: balance; }
+.legal-clauses h3:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+.legal-clauses p { max-width: none; margin-top: 1rem; font-size: 1.0625rem; line-height: 1.75; color: var(--color-ink-2); overflow-wrap: break-word; }
+:lang(th) .legal-clauses p, :lang(th) .legal-clauses h3 { line-height: 1.9; }
+.legal-clauses a { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-it-green); text-decoration-thickness: 1px; text-underline-offset: 0.22em; overflow-wrap: anywhere; transition: color var(--dur-short) var(--ease-out); }
+.legal-clauses a:hover { color: var(--color-accent-2); }
+.legal-contact .cl { display: block; }
+.legal-contact { line-height: 1.85; }
+.legal-contact br { display: none; }
+
+@media (min-width: 1100px) {
+  .legal-page .legal-in { grid-template-columns: var(--legal-toc) minmax(0, var(--legal-measure)); column-gap: var(--legal-gap); grid-template-areas: ". head" "toc clauses"; }
+  .legal-head { grid-area: head; }
+  .legal-toc { grid-area: toc; align-self: start; position: sticky; top: calc(76px + var(--space-xl)); margin: 0; padding: 0; border: 0; }
+  .legal-toc ol { display: block; border-left: var(--rule-hair) solid var(--color-rule); }
+  .legal-toc a { padding: 0.4rem 0 0.4rem 1rem; margin-left: -1px; border-left: 1px solid transparent; }
+  .legal-toc a:hover { border-left-color: var(--color-it-green); text-decoration: none; }
+  .legal-clauses { grid-area: clauses; }
+}
+@media (max-width: 40rem) {
+  .legal-toc ol { grid-template-columns: minmax(0, 1fr); }
+  .legal-clauses h3 { margin-top: 2rem; padding-top: 1.75rem; scroll-margin-top: 5.5rem; }
+}
