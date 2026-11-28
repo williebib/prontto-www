@@ -116,6 +116,7 @@ figure[data-slot] figcaption { position: absolute; left: 0; right: 0; bottom: 0;
 .contact-list a { text-decoration: none; color: var(--color-ink); transition: color var(--dur-short) var(--ease-out); }
 .contact-list a:hover { color: var(--color-accent-2); }
 .contact-list .big { font-family: var(--font-outlier); font-variant-numeric: tabular-nums; font-size: clamp(2.25rem, 5vw + 1rem, 5.25rem); letter-spacing: -0.03em; line-height: 1; white-space: nowrap; }
+.contact-list .addr { display: block; font-size: clamp(1.0625rem, 0.9vw + 0.8rem, 1.5rem); line-height: 1.45; color: var(--color-ink); overflow-wrap: anywhere; max-width: 36ch; }
 .contact-list .mail { font-size: var(--text-section); font-size: clamp(1.25rem, 1.6vw + 0.75rem, 2.25rem); overflow-wrap: anywhere; }
 
 /* ---------- footer ---------- */
@@ -129,6 +130,7 @@ footer.site { background: var(--color-paper-3); border-top: var(--rule-hair) sol
 .foot-nav a:hover { color: var(--color-ink); text-decoration: underline; }
 .legal, .credits { grid-column: 1 / -1; font-size: var(--text-sm); color: var(--color-muted); max-width: none; }
 .legal { padding-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule-2); }
+.taxid { grid-column: 1 / -1; margin-top: calc(-1 * var(--space-md)); font-size: var(--text-sm); color: var(--color-muted); font-variant-numeric: tabular-nums; }
 .credits { margin-top: calc(-1 * var(--space-md)); }
 .credits a { color: var(--color-ink-2); }
 
