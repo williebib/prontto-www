@@ -16,8 +16,8 @@
   使用 Rim 風格為基礎，改為深炭藍底＋暖白區塊，意大利綠 #009246／白／紅 #CE2B37 只當細條與重點色。
 - 檢查：`sloplint --render`（Hallmark 內建）在 8 種螢幕寬度檢查，0 FAIL；`--kept` 確認舊版全部 7 個連結、9 個標題都保留。
 - 新 logo：自繪 SVG 字標「VOC」＋綠白紅細條（img/logo-voc.svg、img/favicon.svg）。刻意不使用 ENI 六腳狗或 Versalis 標誌。舊 logo.png 保留未刪。
-- 新樣式只套用在中文首頁 index.html：home.css（頁面）＋tokens.css、base.css（設計變數與基礎）。
-  en.html、th.html 與隱私／條款頁仍使用舊的 style.css，尚未改版。
+- 新樣式套用在 index.html、en.html、th.html（中／英／泰）：home.css（頁面）＋tokens.css、base.css（設計變數與基礎）。
+  隱私／條款頁（法律文件）仍使用舊的 style.css，刻意不改。泰文頁加用 Noto Sans Thai 字型。
 - 照片（Wikimedia Commons，已下載到 img/）：Porto Marghera 空拍（Marc Ryckaert, CC BY-SA 4.0）、
   威尼斯大運河（Wolfgang Moroder, CC BY-SA 3.0）、高雄港貨櫃碼頭（tommy.lan, CC BY-SA 2.0）。
   授權要求標示作者；依 Willie 要求以接近底色的小字放在頁尾，未放地點說明文字。完整出處見 img/CREDITS.txt。
@@ -29,7 +29,7 @@
 4. 「與意大利的連結」新增並加粗：貨款由客戶依原廠付款條件直接支付予原廠，款項不經本公司帳戶；
    本公司為原廠代理，非貿易商，專責報價、訂單協調與售後服務。資料表新增「付款方式」。
 5. 交貨條件：全部為 CIF，自產地至亞洲主要港口（Asia main port）；業務項目文字與資料表「交貨條件」已更新。
-6. 電子信箱改為 willie@prontto.com.tw（全站含隱私／條款頁）。
+6. 電子信箱：先改為 willie@prontto.com.tw，後依 Willie 要求改為 claire@prontto.com.tw（全站含隱私／條款頁，見文末）。
 7. 不顯示照片拍攝地點說明；頂部副標縮為一句，完整原文移到「關於我們」；刪除小標「Versalis ・ An ENI Group Company ・ 台灣代理商」（內容併入資料表）。
 
 ## 不可更動 Do NOT change
@@ -39,9 +39,14 @@
 - 不得加入未經 Willie 提供的數字、客戶、認證或證言。
 
 ## 待辦 Pending
-- 英文版 en.html、泰文版 th.html 套用新設計並同步以上內容修改。
+- 請 Willie 確認 claire@prontto.com.tw 是否正確（Willie 沒有親口給地址，是從公司信箱慣例與舊資料推定）。
 - 頁面仍有「進口」字樣（如「整櫃進口與批次追溯」）；CIF 條件下進口由客戶辦理，待 Willie 決定是否調整。
-- 照片授權：CC BY-SA 須標示作者；建議日後換成公有領域／CC0 照片。
+- 照片授權：CC BY-SA 須標示作者；建議日後換成公有領域／CC0 照片。Willie 2026-11-28 另要求找 Ravenna 廠區空拍照。
 
 ## 還原 Revert
 舊版完整保留在 git 歷史中；本次之前的最後一個 commit 即為千問辦公製作的舊版。
+
+## 2026-11-28 (later) / 後續更新
+- EN: en.html and th.html rebuilt in the new design with all content corrections. / 英文、泰文版已改為新設計並套用全部內容修正。
+- Contact email changed from willie@prontto.com.tw to claire@prontto.com.tw on all pages (index/en/th and the email line only of privacy/terms), at the owner's request so mail from unknown senders reaches Claire, not him. Legal text untouched. Address taken from Claire's company mailbox as it appears in the owner's notes and git history; owner to correct if different.
+  聯絡信箱改為 claire@prontto.com.tw（應站長要求：陌生來信由 Claire 處理）。法律頁僅改信箱一行。
