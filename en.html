@@ -8,10 +8,11 @@
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@500&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Sans+Thai:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=IBM+Plex+Sans:wght@400;500&family=Noto+Sans+TC:wght@400;500&family=Noto+Sans+Thai:wght@400;500&family=Noto+Serif+TC:wght@500;600&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="tricolore" aria-hidden="true"><span></span><span></span><span></span></div>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="sheet-head">
@@ -22,7 +23,7 @@
   </div>
   <div class="container nav-row">
     <a class="brand" href="en.html">
-      <span class="brand-mark"><img src="logo.png" alt="VOC Ltd. logo" height="30"></span>
+      <span class="brand-mark"><img src="logo.png" alt="VOC Ltd. logo" height="32"></span>
       <span class="brand-name">VOC Ltd.</span>
     </a>
     <nav class="nav" aria-label="Main">
@@ -37,7 +38,7 @@
         <a href="en.html" aria-current="page" lang="en">EN</a>
         <a href="th.html" lang="th">ไทย</a>
       </nav>
-      <a class="btn btn--primary" href="mailto:willie.chen@prontto.com.tw">Send an enquiry</a>
+      <a class="btn btn--primary" href="mailto:willie.chen@prontto.com.tw?subject=Enquiry">Send an enquiry</a>
     </div>
   </div>
 </header>
@@ -46,10 +47,10 @@
 
 <section class="hero container">
   <div class="hero-copy">
-    <h1>Italian rubber,<br>one Taiwan contact</h1>
+    <h1>Italian rubber,<br><span class="accent">one Taiwan contact</span></h1>
     <p class="lead">Taiwan agent for Versalis, from grade selection to container arrival.</p>
     <div class="actions">
-      <a class="btn btn--primary" href="mailto:willie.chen@prontto.com.tw">Send an enquiry</a>
+      <a class="btn btn--primary" href="mailto:willie.chen@prontto.com.tw?subject=Enquiry">Send an enquiry</a>
       <a class="btn" href="#business">See what we do</a>
     </div>
   </div>
@@ -69,8 +70,9 @@
 </section>
 
 <div class="container dim-wrap">
-  <div class="dim-labels"><span>Versalis, Italy</span><span>Customers in Taiwan</span></div>
+  <span>Versalis, Italy</span>
   <div class="dim" aria-hidden="true"></div>
+  <span>Customers in Taiwan</span>
 </div>
 
 <section class="section container" id="business">
@@ -143,7 +145,7 @@
       </div>
     </div>
     <div class="contact-right">
-      <p>All company mail goes through willie.chen@prontto.com.tw.</p>
+      <p>Send the grade, the quantity and the date; we reply with price and lead time from one desk.</p>
       <a class="btn btn--primary" href="mailto:willie.chen@prontto.com.tw?subject=Enquiry">Send an enquiry</a>
     </div>
   </div>
@@ -152,6 +154,7 @@
 </main>
 
 <footer class="site-foot">
+  <div class="tricolore" aria-hidden="true"><span></span><span></span><span></span></div>
   <div class="container">
     <div class="foot-grid">
       <span>© VOC Ltd.</span>

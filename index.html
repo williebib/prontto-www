@@ -8,10 +8,11 @@
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@500&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Sans+Thai:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=IBM+Plex+Sans:wght@400;500&family=Noto+Sans+TC:wght@400;500&family=Noto+Sans+Thai:wght@400;500&family=Noto+Serif+TC:wght@500;600&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="tricolore" aria-hidden="true"><span></span><span></span><span></span></div>
 <a class="skip" href="#main">跳到主要內容</a>
 
 <header class="sheet-head">
@@ -22,7 +23,7 @@
   </div>
   <div class="container nav-row">
     <a class="brand" href="index.html">
-      <span class="brand-mark"><img src="logo.png" alt="馬雲有限公司 VOC Ltd." height="30"></span>
+      <span class="brand-mark"><img src="logo.png" alt="馬雲有限公司 VOC Ltd." height="32"></span>
       <span class="brand-name">VOC Ltd.</span>
     </a>
     <nav class="nav" aria-label="主要選單">
@@ -37,7 +38,7 @@
         <a href="en.html" lang="en">EN</a>
         <a href="th.html" lang="th">ไทย</a>
       </nav>
-      <a class="btn btn--primary" href="mailto:willie.chen@prontto.com.tw">來信詢價</a>
+      <a class="btn btn--primary" href="mailto:willie.chen@prontto.com.tw?subject=%E8%A9%A2%E5%83%B9">來信詢價</a>
     </div>
   </div>
 </header>
@@ -46,10 +47,10 @@
 
 <section class="hero container">
   <div class="hero-copy">
-    <h1>義大利合成橡膠<br>台灣一個窗口</h1>
+    <h1>義大利合成橡膠<br><span class="accent">台灣一個窗口</span></h1>
     <p class="lead">Versalis（ENI 集團）台灣代理商，牌號選定到貨櫃到港只對一個窗口。</p>
     <div class="actions">
-      <a class="btn btn--primary" href="mailto:willie.chen@prontto.com.tw">寄送詢價</a>
+      <a class="btn btn--primary" href="mailto:willie.chen@prontto.com.tw?subject=%E8%A9%A2%E5%83%B9">寄送詢價</a>
       <a class="btn" href="#business">看業務項目</a>
     </div>
   </div>
@@ -69,8 +70,9 @@
 </section>
 
 <div class="container dim-wrap">
-  <div class="dim-labels"><span>義大利原廠</span><span>台灣客戶</span></div>
+  <span>義大利原廠</span>
   <div class="dim" aria-hidden="true"></div>
+  <span>台灣客戶</span>
 </div>
 
 <section class="section container" id="business">
@@ -143,7 +145,7 @@
       </div>
     </div>
     <div class="contact-right">
-      <p>公司對外信箱統一使用 willie.chen@prontto.com.tw。</p>
+      <p>詢價請附牌號、數量與交期；我們在同一個窗口回覆報價與產期。</p>
       <a class="btn btn--primary" href="mailto:willie.chen@prontto.com.tw?subject=%E8%A9%A2%E5%83%B9">寄送詢價</a>
     </div>
   </div>
@@ -152,6 +154,7 @@
 </main>
 
 <footer class="site-foot">
+  <div class="tricolore" aria-hidden="true"><span></span><span></span><span></span></div>
   <div class="container">
     <div class="foot-grid">
       <span>© 馬雲有限公司 VOC Ltd.</span>
