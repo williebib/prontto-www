@@ -1,28 +1,47 @@
 <!DOCTYPE html>
+<!-- 2026-11-28: legal page moved to the new site design; clause wording unchanged (see _notes/CHANGELOG.md). -->
 <html lang="th">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>นโยบายความเป็นส่วนตัว | VOC Ltd.</title>
 <meta name="robots" content="index,follow">
-<link rel="icon" href="logo.png">
-<link rel="stylesheet" href="style.css">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="home.css">
 </head>
 <body>
-<div class="tricolore"></div>
-<header class="site"><div class="wrap head-in">
-  <div class="brand">
-    <a href="th.html"><img src="logo.png" alt="VOC Ltd. logo"></a>
-    <span class="name"><b>บริษัท หม่าหยุน จำกัด</b>VOC Ltd.　นโยบายความเป็นส่วนตัว</span>
-  </div>
-  <nav class="langs" aria-label="ภาษา">
-    <a href="privacy.html">中文</a>
-    <a href="privacy-en.html">English</a>
-    <a href="privacy-th.html" aria-current="page">ไทย</a>
-  </nav>
-</div></header>
+<div class="tricolore" aria-hidden="true"><span></span><span></span><span></span></div>
 
-<main class="legal"><div class="wrap">
+<header class="site">
+  <div class="container head-in">
+    <a class="brand" href="th.html" aria-label="หน้าแรก VOC Ltd.">
+      <svg class="mark" viewBox="0 0 106 48" aria-hidden="true" focusable="false">
+        <polygon fill="currentColor" points="0,4 9.5,4 17.5,29 25.5,4 35,4 22,38 13,38"/>
+        <path fill="none" stroke="currentColor" stroke-width="6.5" d="M55,8.25 a12.75,12.75 0 1 0 0.01,0 z"/>
+        <path fill="none" stroke="currentColor" stroke-width="6.5" d="M102.2,11.8 A12.75,12.75 0 1 0 102.2,30.2"/>
+        <rect class="m-g" x="0" y="43" width="34" height="4"/>
+        <rect class="m-w" x="36" y="43" width="34" height="4"/>
+        <rect class="m-r" x="72" y="43" width="34" height="4"/>
+      </svg>
+      <span class="name"><b>บริษัท หม่าหยุน จำกัด</b><span>VOC Ltd.</span></span>
+    </a>
+    <div class="head-end">
+      <nav class="langs" aria-label="ภาษา">
+        <a href="privacy.html" lang="zh-Hant">中文</a>
+        <a href="privacy-en.html" lang="en">English</a>
+        <a href="privacy-th.html" lang="th" aria-current="page">ไทย</a>
+      </nav>
+      <a class="btn btn--line head-cta" href="th.html#contact">ติดต่อเรา</a>
+    </div>
+  </div>
+</header>
+
+<main class="legal-page"><div class="container legal-in">
   <h2><span class="it"></span>นโยบายความเป็นส่วนตัว</h2>
   <p>บริษัท หม่าหยุน จำกัด (VOC Ltd.)　มีผลวันที่ 22 ตุลาคม 2026</p>
 
@@ -50,11 +69,33 @@
   <h3>8. ช่องทางติดต่อ</h3>
   <p>บริษัท หม่าหยุน จำกัด (VOC Ltd.)<br>
   โทรศัพท์: <a href="tel:+886228836089">+886 2 2883 6089</a>　
-  อีเมล: <a href="mailto:claire@prontto.com.tw">claire@prontto.com.tw</a></p>
+  อีเมล: <a href="mailto:claire@prontto.com.tw">claire@prontto.com.tw</a><br>
+  ที่อยู่: 4F., No. 250, Sec. 4, Chongqing N. Rd., Shilin Dist., Taipei City 111, Taiwan<br>
+  เลขประจำตัวผู้เสียภาษี: 50764847</p>
 </div></main>
 
-<footer class="site"><div class="wrap">
-  <nav><a href="th.html">กลับสู่หน้าหลัก</a><a href="terms-th.html">ข้อกำหนดการใช้บริการ</a></nav>
-</div></footer>
+<footer class="site">
+  <div class="container foot-in">
+    <div class="foot-brand">
+      <svg class="mark" viewBox="0 0 106 48" aria-hidden="true" focusable="false">
+        <polygon fill="currentColor" points="0,4 9.5,4 17.5,29 25.5,4 35,4 22,38 13,38"/>
+        <path fill="none" stroke="currentColor" stroke-width="6.5" d="M55,8.25 a12.75,12.75 0 1 0 0.01,0 z"/>
+        <path fill="none" stroke="currentColor" stroke-width="6.5" d="M102.2,11.8 A12.75,12.75 0 1 0 102.2,30.2"/>
+        <rect class="m-g" x="0" y="43" width="34" height="4"/>
+        <rect class="m-w" x="36" y="43" width="34" height="4"/>
+        <rect class="m-r" x="72" y="43" width="34" height="4"/>
+      </svg>
+      <p class="foot-name">บริษัท หม่าหยุน จำกัด (VOC Ltd.)</p>
+    </div>
+    <nav class="foot-nav" aria-label="ส่วนท้ายเว็บไซต์">
+      <a href="th.html">กลับสู่หน้าหลัก</a>
+      <a href="terms-th.html">ข้อกำหนดการใช้บริการ</a>
+      <a href="privacy.html" lang="zh-Hant">中文</a>
+      <a href="privacy-en.html" lang="en">English</a>
+    </nav>
+    <p class="legal">© บริษัท หม่าหยุน จำกัด (VOC Ltd.)　ข้อมูลบนเว็บไซต์นี้มีไว้เพื่ออ้างอิงทั่วไป ไม่ถือเป็นการเสนอราคาหรือสัญญา</p>
+    <p class="taxid">เลขประจำตัวผู้เสียภาษี 50764847</p>
+  </div>
+</footer>
 </body>
 </html>

@@ -1,28 +1,46 @@
 <!DOCTYPE html>
+<!-- 2026-11-28: legal page moved to the new site design; clause wording unchanged (see _notes/CHANGELOG.md). -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy | VOC Ltd.</title>
 <meta name="robots" content="index,follow">
-<link rel="icon" href="logo.png">
-<link rel="stylesheet" href="style.css">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="home.css">
 </head>
 <body>
-<div class="tricolore"></div>
-<header class="site"><div class="wrap head-in">
-  <div class="brand">
-    <a href="en.html"><img src="logo.png" alt="VOC Ltd. logo"></a>
-    <span class="name"><b>VOC Ltd.</b>Privacy Policy</span>
-  </div>
-  <nav class="langs" aria-label="Language">
-    <a href="privacy.html">中文</a>
-    <a href="privacy-en.html" aria-current="page">English</a>
-    <a href="privacy-th.html">ไทย</a>
-  </nav>
-</div></header>
+<div class="tricolore" aria-hidden="true"><span></span><span></span><span></span></div>
 
-<main class="legal"><div class="wrap">
+<header class="site">
+  <div class="container head-in">
+    <a class="brand" href="en.html" aria-label="VOC Ltd. home">
+      <svg class="mark" viewBox="0 0 106 48" aria-hidden="true" focusable="false">
+        <polygon fill="currentColor" points="0,4 9.5,4 17.5,29 25.5,4 35,4 22,38 13,38"/>
+        <path fill="none" stroke="currentColor" stroke-width="6.5" d="M55,8.25 a12.75,12.75 0 1 0 0.01,0 z"/>
+        <path fill="none" stroke="currentColor" stroke-width="6.5" d="M102.2,11.8 A12.75,12.75 0 1 0 102.2,30.2"/>
+        <rect class="m-g" x="0" y="43" width="34" height="4"/>
+        <rect class="m-w" x="36" y="43" width="34" height="4"/>
+        <rect class="m-r" x="72" y="43" width="34" height="4"/>
+      </svg>
+      <span class="name"><b>VOC Ltd.</b><span>馬雲有限公司</span></span>
+    </a>
+    <div class="head-end">
+      <nav class="langs" aria-label="Language">
+        <a href="privacy.html" lang="zh-Hant">中文</a>
+        <a href="privacy-en.html" lang="en" aria-current="page">English</a>
+        <a href="privacy-th.html" lang="th">ไทย</a>
+      </nav>
+      <a class="btn btn--line head-cta" href="en.html#contact">Contact us</a>
+    </div>
+  </div>
+</header>
+
+<main class="legal-page"><div class="container legal-in">
   <h2><span class="it"></span>Privacy Policy</h2>
   <p>VOC Ltd.　Effective: 22 October 2026</p>
 
@@ -50,11 +68,33 @@
   <h3>8. Contact</h3>
   <p>VOC Ltd.<br>
   Telephone: <a href="tel:+886228836089">+886 2 2883 6089</a>　
-  Email: <a href="mailto:claire@prontto.com.tw">claire@prontto.com.tw</a></p>
+  Email: <a href="mailto:claire@prontto.com.tw">claire@prontto.com.tw</a><br>
+  Address: 4F., No. 250, Sec. 4, Chongqing N. Rd., Shilin Dist., Taipei City 111, Taiwan<br>
+  Tax ID (Uniform No.): 50764847</p>
 </div></main>
 
-<footer class="site"><div class="wrap">
-  <nav><a href="en.html">Back to home</a><a href="terms-en.html">Terms of Service</a></nav>
-</div></footer>
+<footer class="site">
+  <div class="container foot-in">
+    <div class="foot-brand">
+      <svg class="mark" viewBox="0 0 106 48" aria-hidden="true" focusable="false">
+        <polygon fill="currentColor" points="0,4 9.5,4 17.5,29 25.5,4 35,4 22,38 13,38"/>
+        <path fill="none" stroke="currentColor" stroke-width="6.5" d="M55,8.25 a12.75,12.75 0 1 0 0.01,0 z"/>
+        <path fill="none" stroke="currentColor" stroke-width="6.5" d="M102.2,11.8 A12.75,12.75 0 1 0 102.2,30.2"/>
+        <rect class="m-g" x="0" y="43" width="34" height="4"/>
+        <rect class="m-w" x="36" y="43" width="34" height="4"/>
+        <rect class="m-r" x="72" y="43" width="34" height="4"/>
+      </svg>
+      <p class="foot-name">VOC Ltd. 馬雲有限公司</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="en.html">Back to home</a>
+      <a href="terms-en.html">Terms of Service</a>
+      <a href="privacy.html" lang="zh-Hant">中文</a>
+      <a href="privacy-th.html" lang="th">ไทย</a>
+    </nav>
+    <p class="legal">© VOC Ltd.　Information on this website is for general reference only and does not constitute a quotation or a contract.</p>
+    <p class="taxid">Tax ID (Uniform No.) 50764847</p>
+  </div>
+</footer>
 </body>
 </html>
